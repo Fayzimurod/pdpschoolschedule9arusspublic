@@ -13,9 +13,9 @@ A modern, responsive web application for displaying weekly class schedules with 
 - **Fully Responsive** - Perfect display on all devices
 - **Rich UI Effects** - Smooth transitions and hover animations
 
-<!-- ## 🚀 Live Demo
+## 🚀 Live Demo
 
-[View Live Demo](https://yourusername.github.io/schedule-app) *(Update with your GitHub Pages URL)* -->
+[View Live Demo](https://fayzimurod.github.io/pdpschoolschedule9arusspublic/) *(Update with your GitHub Pages URL)*
 
 <!-- ## 📋 Schedule Structure
 

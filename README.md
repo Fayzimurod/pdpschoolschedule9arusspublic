@@ -15,7 +15,7 @@ A modern, responsive web application for displaying weekly class schedules with 
 
 ## 🚀 Live Demo
 
-[View Live Demo](https://fayzimurod.github.io/pdpschoolschedule9arusspublic/) *(Update with your GitHub Pages URL)*
+[View Live](https://fayzimurod.github.io/pdpschoolschedule9arusspublic/) <!-- *(Update with your GitHub Pages URL)* -->
 
 <!-- ## 📋 Schedule Structure
 
